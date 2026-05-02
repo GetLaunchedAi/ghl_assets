@@ -1,0 +1,16 @@
+{
+  "name": "ghl-assets",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cloudflare Pages CDN for GHL snapshot custom CSS/JS",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node build.js --watch",
+    "clean": "node -e \"require('fs').rmSync('snapshots',{recursive:true,force:true})\" && node build.js"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49"
+  }
+}

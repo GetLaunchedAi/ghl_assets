@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Pull shared base into compiled output */
+@import "../../shared/base.css";
+
+/* === Brand tokens === */
+:root {
+  --brand: #2563eb;
+  --brand-dark: #1e40af;
+  --accent: #f59e0b;
+}
+
+/* === Reusable components === */
+@layer components {
+  .btn-brand {
+    @apply inline-flex items-center justify-center px-5 py-3 rounded-lg font-semibold transition;
+    background: var(--brand);
+    color: #fff;
+  }
+  .btn-brand:hover { background: var(--brand-dark); }
+
+  .section-pad { @apply py-16 md:py-24; }
+}
+
+/* === Custom overrides === */
+/* Add client-specific CSS below */

@@ -1,0 +1,9 @@
+/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300, must-revalidate
+
+/snapshots/*/style.css
+  Content-Type: text/css; charset=utf-8
+
+/snapshots/*/script.js
+  Content-Type: application/javascript; charset=utf-8
