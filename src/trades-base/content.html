@@ -1,0 +1,110 @@
+<!--
+  Trades-Base content stub.
+  Tailwind scans this file for class names so the utilities used in input.css
+  components and on typical trade-business landing pages are emitted in style.css.
+  Do not link this file from anywhere — it's a build-time scan target.
+-->
+
+<!-- Hero -->
+<section class="section-pad-y section-pad-x bg-gray-50">
+  <div class="container mx-auto max-w-5xl text-center">
+    <h1 class="text-4xl md:text-6xl font-bold tracking-tight text-gray-900">
+      Honest pricing. Real techs. Same-day estimates.
+    </h1>
+    <p class="mt-4 md:mt-6 text-lg md:text-xl text-gray-600 max-w-2xl mx-auto">
+      Locally owned and licensed. Tell us what you need and we'll get you a written quote within the day.
+    </p>
+    <div class="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
+      <a href="#quote" class="btn-trade">Get My Quote</a>
+      <a href="tel:+12695550142" class="btn-trade-accent">Call Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- Trust row -->
+<div class="kwd-trust-row">
+  <img src="/img/bbb.svg" alt="BBB Accredited">
+  <img src="/img/licensed.svg" alt="Licensed">
+  <img src="/img/insured.svg" alt="Insured">
+  <img src="/img/google.svg" alt="Google Reviews">
+</div>
+
+<!-- CTA card -->
+<section class="section-pad-y section-pad-x">
+  <div class="container mx-auto max-w-3xl">
+    <div class="kwd-cta-card">
+      <h2 class="text-3xl font-bold">Ready to get started?</h2>
+      <p class="mt-2 opacity-90">Tell us what's going on and we'll text you within 30 minutes.</p>
+      <a href="#quote" class="btn-trade-accent mt-6 inline-block">Get My Quote</a>
+    </div>
+  </div>
+</section>
+
+<!-- Form section -->
+<section id="quote" class="section-pad-y section-pad-x bg-gray-50">
+  <div class="container mx-auto">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-8">Get a free quote</h2>
+    <div class="kwd-form-wrapper">
+      <form>
+        <label>First name
+          <input type="text" name="first_name" required>
+        </label>
+        <label>Phone
+          <input type="tel" name="phone" required>
+        </label>
+        <label>Service address
+          <input type="text" name="service_address" required>
+        </label>
+        <label>What do you need?
+          <textarea name="job_description" rows="4" required></textarea>
+        </label>
+        <button type="submit" class="btn-trade w-full">Get My Quote</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="section-pad-y section-pad-x">
+  <div class="container mx-auto max-w-5xl">
+    <h2 class="text-3xl font-bold text-center mb-10">What customers say</h2>
+    <div class="grid gap-6 md:grid-cols-3">
+      <div class="kwd-testimonial">
+        <div class="kwd-testimonial-stars">★★★★★</div>
+        <p class="text-gray-700">"Showed up on time, fair price, fixed it the same day."</p>
+        <p class="mt-3 text-sm text-gray-500">— Sarah M., Kalamazoo</p>
+      </div>
+      <div class="kwd-testimonial">
+        <div class="kwd-testimonial-stars">★★★★★</div>
+        <p class="text-gray-700">"Clear quote, no surprises. Will use again."</p>
+        <p class="mt-3 text-sm text-gray-500">— Jake R., Portage</p>
+      </div>
+      <div class="kwd-testimonial">
+        <div class="kwd-testimonial-stars">★★★★★</div>
+        <p class="text-gray-700">"Texted me back within 5 minutes. Old-school service."</p>
+        <p class="mt-3 text-sm text-gray-500">— Linda P., Battle Creek</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-gray-900 text-gray-300 py-10 px-4 md:px-8">
+  <div class="container mx-auto max-w-5xl flex flex-col md:flex-row gap-6 md:justify-between md:items-center">
+    <div>
+      <p class="font-semibold text-white">Acme Trades</p>
+      <p class="text-sm">1234 Industrial Dr, Kalamazoo MI</p>
+      <p class="text-sm">(269) 555-0142</p>
+    </div>
+    <div class="flex gap-4 text-sm">
+      <a href="#" class="hover:text-white">Services</a>
+      <a href="#" class="hover:text-white">Reviews</a>
+      <a href="#" class="hover:text-white">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Sticky call bar (toggled by script.js when scrolled past 50%) -->
+<div class="kwd-sticky-call" data-sticky-call>
+  <a href="tel:+12695550142">Tap to call now</a>
+</div>

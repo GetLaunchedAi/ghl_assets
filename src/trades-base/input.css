@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Pull shared base into compiled output */
+@import "../../shared/base.css";
+
+/* === Brand tokens === */
+/* Defaults are deep-blue / amber; per-client deployments override --brand and --accent. */
+:root {
+  --brand: #1e3a8a;
+  --brand-dark: #1e40af;
+  --accent: #f59e0b;
+  --success: #10b981;
+  --danger: #dc2626;
+}
+
+/* === Reusable components === */
+@layer components {
+  /* Branded CTA button */
+  .btn-trade {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-lg font-semibold transition;
+    background: var(--brand);
+    color: #fff;
+  }
+  .btn-trade:hover { background: var(--brand-dark); }
+
+  /* Accent variant — for secondary CTAs and "book now" highlights */
+  .btn-trade-accent {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-lg font-semibold transition;
+    background: var(--accent);
+    color: #1f2937;
+  }
+  .btn-trade-accent:hover { filter: brightness(0.95); }
+
+  /* Form wrapper styling for embedded GHL forms and headless forms */
+  .kwd-form-wrapper {
+    @apply max-w-2xl mx-auto p-6 bg-white rounded-xl shadow-md;
+  }
+
+  /* Inline call-to-text card — landing page hero CTA block */
+  .kwd-cta-card {
+    @apply rounded-2xl p-8 text-center;
+    background: linear-gradient(135deg, var(--brand) 0%, var(--brand-dark) 100%);
+    color: #fff;
+  }
+
+  /* Trust badges row (BBB, licensed, insured, etc.) */
+  .kwd-trust-row {
+    @apply flex items-center justify-center gap-6 flex-wrap py-6 border-t border-gray-200;
+  }
+  .kwd-trust-row img {
+    @apply h-10 transition;
+    filter: grayscale(1);
+    opacity: 0.7;
+  }
+  .kwd-trust-row img:hover {
+    filter: grayscale(0);
+    opacity: 1;
+  }
+
+  /* Sticky call-now bar for mobile — toggled visible by script.js */
+  .kwd-sticky-call {
+    @apply fixed bottom-0 left-0 right-0 z-40 px-4 py-3 text-center font-semibold shadow-lg;
+    background: var(--brand);
+    color: #fff;
+    transform: translateY(110%);
+    transition: transform 250ms ease;
+  }
+  .kwd-sticky-call.is-visible { transform: translateY(0); }
+  .kwd-sticky-call a { color: #fff; text-decoration: none; }
+
+  /* Section spacing helpers */
+  .section-pad-y { @apply py-16 md:py-24; }
+  .section-pad-x { @apply px-4 md:px-8; }
+
+  /* Testimonial card */
+  .kwd-testimonial {
+    @apply bg-white rounded-xl p-6 shadow-sm border border-gray-100;
+  }
+  .kwd-testimonial-stars {
+    @apply text-yellow-500 mb-2;
+  }
+}
+
+/* === Form input polish (scoped to our wrappers) === */
+.kwd-form-wrapper input,
+.kwd-form-wrapper textarea,
+.kwd-form-wrapper select {
+  @apply w-full border border-gray-300 rounded-lg px-3 py-2 transition;
+}
+.kwd-form-wrapper input:focus,
+.kwd-form-wrapper textarea:focus,
+.kwd-form-wrapper select:focus {
+  outline: none;
+  border-color: transparent;
+  box-shadow: 0 0 0 2px var(--brand);
+}
+.kwd-form-wrapper label {
+  @apply block mb-3 text-sm font-medium text-gray-700;
+}
+
+/* === White-label: hide GHL footer branding === */
+.ghl-footer,
+[class*="powered-by"] { display: none !important; }
