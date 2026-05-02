@@ -1,0 +1,41 @@
+{
+  "_doc": "Source of truth: snapshots/trades-base/docs/custom-values.md. Required + optional + brand/tone + compliance. Sensitive bits use placeholder values flagged with placeholder:true so 04-verify.js can warn the operator.",
+  "values": [
+    { "name": "business_name",        "value": "Smith Services Inc",                                            "category": "required" },
+    { "name": "business_phone",       "value": "(269) 555-0000",                                                "category": "required", "placeholder": true },
+    { "name": "business_email",       "value": "info@smithservicesinc.com",                                     "category": "required", "placeholder": true },
+    { "name": "business_address",     "value": "1234 Industrial Dr, Kalamazoo MI 49001",                        "category": "required", "placeholder": true },
+    { "name": "service_area",         "value": "Kalamazoo, Portage, Battle Creek, and surrounding areas",       "category": "required", "placeholder": true },
+    { "name": "review_link",          "value": "https://g.page/r/REPLACE_WITH_GOOGLE_REVIEW_CID/review",        "category": "required", "placeholder": true },
+    { "name": "booking_link",         "value": "https://smithservicesinc.com/book",                             "category": "required", "placeholder": true },
+    { "name": "office_hours",         "value": "Mon-Fri 7 AM-6 PM, Sat 8 AM-noon",                              "category": "required", "placeholder": true },
+    { "name": "after_hours_message",  "value": "Thanks for reaching out. We're closed but will get back to you first thing in the morning.", "category": "required" },
+    { "name": "owner_name",           "value": "Smith",                                                         "category": "required", "placeholder": true },
+
+    { "name": "emergency_phone",      "value": "(269) 555-0911",                                                "category": "optional", "placeholder": true },
+    { "name": "dispatch_email",       "value": "dispatch@smithservicesinc.com",                                 "category": "optional", "placeholder": true },
+    { "name": "owner_phone",          "value": "(269) 555-0177",                                                "category": "optional", "placeholder": true },
+    { "name": "social_facebook",      "value": "https://facebook.com/smithservicesinc",                         "category": "optional", "placeholder": true },
+    { "name": "social_instagram",     "value": "https://instagram.com/smithservicesinc",                        "category": "optional", "placeholder": true },
+    { "name": "website_url",          "value": "https://smithservicesinc.com",                                  "category": "optional", "placeholder": true },
+    { "name": "financing_link",       "value": "https://smithservicesinc.com/financing",                        "category": "optional", "placeholder": true },
+    { "name": "financing_threshold",  "value": "2500",                                                          "category": "optional" },
+    { "name": "service_warranty_text","value": "We back our work with a 2-year labor warranty.",                "category": "optional" },
+    { "name": "tech_dispatch_text_default", "value": "{{contact.first_name}}, your tech is on the way and should arrive in about 15 minutes.", "category": "optional" },
+    { "name": "seasonal_tuneup_offer","value": "$89 fall furnace tuneup",                                       "category": "optional" },
+    { "name": "min_review_for_auto_thanks", "value": "5",                                                       "category": "optional" },
+    { "name": "typical_lead_time",    "value": "1-2 weeks",                                                     "category": "optional" },
+    { "name": "payment_link",         "value": "https://smithservicesinc.com/pay",                              "category": "optional", "placeholder": true },
+
+    { "name": "tone_signoff_short",       "value": "- {{custom_values.owner_name}}",                            "category": "tone" },
+    { "name": "tone_signoff_long",        "value": "Thanks,\n{{custom_values.owner_name}}\n{{custom_values.business_name}}", "category": "tone" },
+    { "name": "tone_greeting_first_msg",  "value": "Hi {{contact.first_name}}, this is {{custom_values.owner_name}} from {{custom_values.business_name}}.", "category": "tone" },
+    { "name": "tone_greeting_repeat",     "value": "Hi {{contact.first_name}}, {{custom_values.owner_name}} here.", "category": "tone" },
+
+    { "name": "compliance_sms_footer",    "value": "Reply STOP to opt out. HELP for help.",                     "category": "compliance" },
+    { "name": "compliance_first_message_check_enabled", "value": "true",                                        "category": "compliance" },
+    { "name": "compliance_email_unsub_html", "value": "<p style=\"font-size:11px;color:#666\">You're getting this because you contacted {{custom_values.business_name}}. <a href=\"{{unsubscribe_url}}\">Unsubscribe</a>.</p>", "category": "compliance" },
+    { "name": "a2p_brand_id",         "value": "REPLACE_WITH_A2P_BRAND_ID",                                     "category": "compliance", "placeholder": true },
+    { "name": "a2p_campaign_id",      "value": "REPLACE_WITH_A2P_CAMPAIGN_ID",                                  "category": "compliance", "placeholder": true }
+  ]
+}

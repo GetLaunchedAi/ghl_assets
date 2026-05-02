@@ -1,0 +1,44 @@
+{
+  "_doc": "Source of truth: snapshots/trades-base/docs/tags.md. Static seed list only. stage:* is added on demand by the Stage Mirror workflow. mct:cooldown and apt:confirmed are transient runtime tags and are NOT seeded here.",
+  "tags": [
+    "trade:hvac",
+    "trade:electric",
+    "trade:roofing",
+    "trade:septic",
+    "trade:asphalt",
+    "trade:fence",
+    "trade:concrete",
+    "trade:other",
+
+    "source:gbp",
+    "source:website",
+    "source:referral",
+    "source:yard-sign",
+    "source:repeat",
+    "source:facebook",
+    "source:phone",
+    "source:walk-in",
+    "source:other",
+
+    "status:won",
+    "status:lost",
+    "status:dead",
+    "status:repeat",
+    "status:vip",
+    "status:dnc-sms",
+    "status:dnc-email",
+    "status:review-left",
+    "status:review-not-left",
+    "status:warranty-active",
+
+    "priority:hot",
+    "priority:warm",
+    "priority:cold",
+    "priority:nurture",
+
+    "seasonal:spring-tuneup",
+    "seasonal:fall-tuneup",
+    "seasonal:storm-followup",
+    "seasonal:winter-prep"
+  ]
+}

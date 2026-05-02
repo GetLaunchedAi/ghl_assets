@@ -1,0 +1,179 @@
+{
+  "tags": [
+    {
+      "name": "trade:hvac",
+      "created": true,
+      "id": "VFIOLLfkbjaJu5dZ14sW"
+    },
+    {
+      "name": "trade:electric",
+      "created": true,
+      "id": "HnVJCakSwVuEG7lDmbd1"
+    },
+    {
+      "name": "trade:roofing",
+      "created": true,
+      "id": "kuKY8HhcTUKMGEaYedze"
+    },
+    {
+      "name": "trade:septic",
+      "created": true,
+      "id": "cq8uGSmVnQESfE5qY3Ac"
+    },
+    {
+      "name": "trade:asphalt",
+      "created": true,
+      "id": "l3kDflMD7R3VRDnEneaj"
+    },
+    {
+      "name": "trade:fence",
+      "created": true,
+      "id": "k1BLfI3gyO33nOYZFkOX"
+    },
+    {
+      "name": "trade:concrete",
+      "created": true,
+      "id": "AReuf9IO6vrrQnoVIFuL"
+    },
+    {
+      "name": "trade:other",
+      "created": true,
+      "id": "curaOXlPiZYCtz8XkC0W"
+    },
+    {
+      "name": "source:gbp",
+      "created": true,
+      "id": "25UgWMmc4GU92Pc3JofM"
+    },
+    {
+      "name": "source:website",
+      "created": true,
+      "id": "NzkZEegeN2B5j95CKhcK"
+    },
+    {
+      "name": "source:referral",
+      "created": true,
+      "id": "93TAZT3rNTzTUueR8pjx"
+    },
+    {
+      "name": "source:yard-sign",
+      "created": true,
+      "id": "XmSu6BZVOGQW8khnKzSs"
+    },
+    {
+      "name": "source:repeat",
+      "created": true,
+      "id": "dgiw8zTF28Ax2ogvdVvi"
+    },
+    {
+      "name": "source:facebook",
+      "created": true,
+      "id": "WAME5TijyLhKUnbQIap1"
+    },
+    {
+      "name": "source:phone",
+      "created": true,
+      "id": "2nEGKTeZ5dAbzzG1BOOW"
+    },
+    {
+      "name": "source:walk-in",
+      "created": true,
+      "id": "WJZKB1CNJqwLhNrujDdu"
+    },
+    {
+      "name": "source:other",
+      "created": true,
+      "id": "SIAfaC2dhgkHogwU2txB"
+    },
+    {
+      "name": "status:won",
+      "created": true,
+      "id": "NojDJoaJACPbKOskfpEX"
+    },
+    {
+      "name": "status:lost",
+      "created": true,
+      "id": "B9R0Q4HBVikKkmK5ihUv"
+    },
+    {
+      "name": "status:dead",
+      "created": true,
+      "id": "vIGbjCm0n6wcQJs7POK4"
+    },
+    {
+      "name": "status:repeat",
+      "created": true,
+      "id": "UeVlhcCM3symh1gODIT6"
+    },
+    {
+      "name": "status:vip",
+      "created": true,
+      "id": "ohrYht4eS8yUCOjEeRJy"
+    },
+    {
+      "name": "status:dnc-sms",
+      "created": true,
+      "id": "6xeV663340AR5E6IHqGR"
+    },
+    {
+      "name": "status:dnc-email",
+      "created": true,
+      "id": "jj2kiZeHwztJhPLTrOhS"
+    },
+    {
+      "name": "status:review-left",
+      "created": true,
+      "id": "57nmf9fPQnF1pD1jMFUn"
+    },
+    {
+      "name": "status:review-not-left",
+      "created": true,
+      "id": "bkXewiMnOrIIhNDi9eRk"
+    },
+    {
+      "name": "status:warranty-active",
+      "created": true,
+      "id": "Rwkk7llyKjaA8yCGBoNT"
+    },
+    {
+      "name": "priority:hot",
+      "created": true,
+      "id": "WJUf7RKy483l2xmW32S6"
+    },
+    {
+      "name": "priority:warm",
+      "created": true,
+      "id": "4CGsCS1BNxDArgGJWQvB"
+    },
+    {
+      "name": "priority:cold",
+      "created": true,
+      "id": "Py7LRkIXEjo94jNgJ7ao"
+    },
+    {
+      "name": "priority:nurture",
+      "created": true,
+      "id": "b4CevaycoqWBp3lGPPfI"
+    },
+    {
+      "name": "seasonal:spring-tuneup",
+      "created": true,
+      "id": "JjcIFDdzC5hxxgqqCaao"
+    },
+    {
+      "name": "seasonal:fall-tuneup",
+      "created": true,
+      "id": "3yoPLdrPQYwBbtm1yJt3"
+    },
+    {
+      "name": "seasonal:storm-followup",
+      "created": true,
+      "id": "jfIa36BbMAy4CkSY44x7"
+    },
+    {
+      "name": "seasonal:winter-prep",
+      "created": true,
+      "id": "JdJ2hHuF0rvhJ0rVZzBA"
+    }
+  ]
+}

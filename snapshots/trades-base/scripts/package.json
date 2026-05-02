@@ -1,0 +1,20 @@
+{
+  "name": "trades-base-scripts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Idempotent build scripts for the Trades-Base GHL snapshot. Creates custom fields, custom values, and tags in a Smith Services Inc (or any) sub-account via the GHL v2 API.",
+  "scripts": {
+    "fields": "node 01-create-custom-fields.js",
+    "values": "node 02-create-custom-values.js",
+    "tags": "node 03-create-tags.js",
+    "verify": "node 04-verify.js",
+    "export": "node 05-export-snapshot-config.js",
+    "all": "npm run fields && npm run values && npm run tags && npm run verify && npm run export"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

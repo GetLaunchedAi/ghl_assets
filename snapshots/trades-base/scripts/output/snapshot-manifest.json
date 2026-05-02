@@ -1,0 +1,620 @@
+{
+  "_doc": "Consolidated snapshot manifest. Source of truth for downstream tooling. Regenerate by running `npm run export`.",
+  "generated": {
+    "at": "2026-05-02T02:40:40.456Z",
+    "locationId": "QK5J9FzxUPBuThl2GDx4",
+    "apiBase": "https://services.leadconnectorhq.com",
+    "apiVersion": "2021-07-28"
+  },
+  "tokenRotation": {
+    "reminder": "Private Integration tokens are revocable per location. If rotated, update .env and re-run `npm run verify` then `npm run export`."
+  },
+  "pipeline": {
+    "id": "IxxnY72brmfhyp0vfcmx",
+    "name": "Jobs",
+    "stages": [
+      {
+        "id": "bbaf184b-54e6-42c3-9bca-0d7a8926b6e9",
+        "name": "New Lead",
+        "position": 0
+      },
+      {
+        "id": "f9234cff-d549-4193-9044-c562a60722b2",
+        "name": "Contacted",
+        "position": 1
+      },
+      {
+        "id": "a4ef3bc6-ae38-45ac-b2a6-0c93835e0682",
+        "name": "Quoted",
+        "position": 2
+      },
+      {
+        "id": "d024ecde-77aa-48b8-b8a2-072debe55fa7",
+        "name": "Scheduled",
+        "position": 3
+      },
+      {
+        "id": "adb3b34b-a725-43ed-8471-d102ab678252",
+        "name": "In Progress",
+        "position": 4
+      },
+      {
+        "id": "2ea5a3ea-a795-4a1e-b76d-05b7c54a80f2",
+        "name": "Completed",
+        "position": 5
+      },
+      {
+        "id": "df660633-b51f-48bb-817a-5a353946eb71",
+        "name": "Review Requested",
+        "position": 6
+      }
+    ]
+  },
+  "customFields": [
+    {
+      "name": "Trade Type",
+      "model": "contact",
+      "dataType": "SINGLE_OPTIONS",
+      "id": "4TpCCk3qg6Mrwi2rM2Xy",
+      "present": true
+    },
+    {
+      "name": "Service Address",
+      "model": "contact",
+      "dataType": "TEXT",
+      "id": "s2qDkdR9YDzs6TamD3cY",
+      "present": true
+    },
+    {
+      "name": "Lead Source",
+      "model": "contact",
+      "dataType": "SINGLE_OPTIONS",
+      "id": "URSIuPp6TNy7xZiiR3tB",
+      "present": true
+    },
+    {
+      "name": "Last Contact Date",
+      "model": "contact",
+      "dataType": "DATE",
+      "id": "IjxU2u9pH1YkATtyxi2l",
+      "present": true
+    },
+    {
+      "name": "Preferred Contact Method",
+      "model": "contact",
+      "dataType": "SINGLE_OPTIONS",
+      "id": "lrGGkKLfVsgBdISJvqUM",
+      "present": true
+    },
+    {
+      "name": "Job Type",
+      "model": "opportunity",
+      "dataType": "TEXT",
+      "id": "FVLoCzMXuWcKGyWrxUJF",
+      "present": true
+    },
+    {
+      "name": "Quote Amount",
+      "model": "opportunity",
+      "dataType": "MONETARY",
+      "id": "J4HwK9mDCyMcqycgZlhH",
+      "present": true
+    },
+    {
+      "name": "Quote Sent Date",
+      "model": "opportunity",
+      "dataType": "DATE",
+      "id": "CkjHKV4csZk6KiLMfOMc",
+      "present": true
+    },
+    {
+      "name": "Scheduled Date",
+      "model": "opportunity",
+      "dataType": "DATE",
+      "id": "Vwxeb0URgHKPgw32tW8G",
+      "present": true
+    },
+    {
+      "name": "Scheduled Time Window",
+      "model": "opportunity",
+      "dataType": "TEXT",
+      "id": "eXwaj1oP3jvisx1BSgya",
+      "present": true
+    },
+    {
+      "name": "Completion Date",
+      "model": "opportunity",
+      "dataType": "DATE",
+      "id": "HlBNjnti0JeY2ZnTL50C",
+      "present": true
+    },
+    {
+      "name": "Job Cost (Final)",
+      "model": "opportunity",
+      "dataType": "MONETARY",
+      "id": "lp8ohrYobHx48mAW3DYn",
+      "present": true
+    },
+    {
+      "name": "Review Sent",
+      "model": "opportunity",
+      "dataType": "CHECKBOX",
+      "id": "UtwBUbr1HADW3DrhIwgK",
+      "present": true
+    },
+    {
+      "name": "Review Left",
+      "model": "opportunity",
+      "dataType": "CHECKBOX",
+      "id": "0f8n1oGGFU6qQ58RFPIq",
+      "present": true
+    },
+    {
+      "name": "Review Star Rating",
+      "model": "opportunity",
+      "dataType": "NUMERICAL",
+      "id": "5cKlOBFVSdIUlDuaL1rX",
+      "present": true
+    },
+    {
+      "name": "Lost Reason",
+      "model": "opportunity",
+      "dataType": "SINGLE_OPTIONS",
+      "id": null,
+      "present": false
+    },
+    {
+      "name": "Won Reason",
+      "model": "opportunity",
+      "dataType": "SINGLE_OPTIONS",
+      "id": "oShTrXtpSgj3QILDumaH",
+      "present": true
+    },
+    {
+      "name": "Tech Assigned",
+      "model": "opportunity",
+      "dataType": "TEXT",
+      "id": "BeMRyeXLOV2hxvjTBLQX",
+      "present": true
+    },
+    {
+      "name": "Tech Vehicle",
+      "model": "opportunity",
+      "dataType": "TEXT",
+      "id": "0BK9cMCx8ldwFBOewP4t",
+      "present": true
+    },
+    {
+      "name": "Job Notes",
+      "model": "opportunity",
+      "dataType": "LARGE_TEXT",
+      "id": "al6grllumtBlPzrK0F0H",
+      "present": true
+    }
+  ],
+  "customValues": [
+    {
+      "name": "business_name",
+      "category": "required",
+      "id": "rQhoyhCWKhZKdb2oYwQM",
+      "present": true,
+      "placeholder": false,
+      "stillPlaceholder": false
+    },
+    {
+      "name": "business_phone",
+      "category": "required",
+      "id": "Rmxgj5pF6lJy53sjYahn",
+      "present": true,
+      "placeholder": true,
+      "stillPlaceholder": true
+    },
+    {
+      "name": "business_email",
+      "category": "required",
+      "id": "RKHlFMHUjOXA20eP0485",
+      "present": true,
+      "placeholder": true,
+      "stillPlaceholder": true
+    },
+    {
+      "name": "business_address",
+      "category": "required",
+      "id": "U8Fkvk5kEilIIfyFp7em",
+      "present": true,
+      "placeholder": true,
+      "stillPlaceholder": true
+    },
+    {
+      "name": "service_area",
+      "category": "required",
+      "id": "zC5Y9Q78Y9RDsPn3H4sk",
+      "present": true,
+      "placeholder": true,
+      "stillPlaceholder": true
+    },
+    {
+      "name": "review_link",
+      "category": "required",
+      "id": "LrA2pJX9E5SKJ1RgqgsX",
+      "present": true,
+      "placeholder": true,
+      "stillPlaceholder": true
+    },
+    {
+      "name": "booking_link",
+      "category": "required",
+      "id": "q4SQ5jvUit7XnRCTypm9",
+      "present": true,
+      "placeholder": true,
+      "stillPlaceholder": true
+    },
+    {
+      "name": "office_hours",
+      "category": "required",
+      "id": "HwtE8BnowgD2kFVk2J3x",
+      "present": true,
+      "placeholder": true,
+      "stillPlaceholder": true
+    },
+    {
+      "name": "after_hours_message",
+      "category": "required",
+      "id": "dUEAGInoXlYkCTGNY3lK",
+      "present": true,
+      "placeholder": false,
+      "stillPlaceholder": false
+    },
+    {
+      "name": "owner_name",
+      "category": "required",
+      "id": "ihX5DowD8vG3PXhIfXTv",
+      "present": true,
+      "placeholder": true,
+      "stillPlaceholder": true
+    },
+    {
+      "name": "emergency_phone",
+      "category": "optional",
+      "id": "f7GZbuqQ8N2yfttz6R4m",
+      "present": true,
+      "placeholder": true,
+      "stillPlaceholder": true
+    },
+    {
+      "name": "dispatch_email",
+      "category": "optional",
+      "id": "xMWYXdi55bYdZ11D8gbh",
+      "present": true,
+      "placeholder": true,
+      "stillPlaceholder": true
+    },
+    {
+      "name": "owner_phone",
+      "category": "optional",
+      "id": "raIefPh7GCXX3XxxxClw",
+      "present": true,
+      "placeholder": true,
+      "stillPlaceholder": true
+    },
+    {
+      "name": "social_facebook",
+      "category": "optional",
+      "id": "SzMMfr3Ntk78rKvF6xfJ",
+      "present": true,
+      "placeholder": true,
+      "stillPlaceholder": true
+    },
+    {
+      "name": "social_instagram",
+      "category": "optional",
+      "id": "pmWOYaZ3d46sgBHJAoH1",
+      "present": true,
+      "placeholder": true,
+      "stillPlaceholder": true
+    },
+    {
+      "name": "website_url",
+      "category": "optional",
+      "id": "ZylfGZ1tazLBMRGXeJwJ",
+      "present": true,
+      "placeholder": true,
+      "stillPlaceholder": true
+    },
+    {
+      "name": "financing_link",
+      "category": "optional",
+      "id": "VZd0PCllNllZmX9kGcTN",
+      "present": true,
+      "placeholder": true,
+      "stillPlaceholder": true
+    },
+    {
+      "name": "financing_threshold",
+      "category": "optional",
+      "id": "0lu31DEza2CTw524lzII",
+      "present": true,
+      "placeholder": false,
+      "stillPlaceholder": false
+    },
+    {
+      "name": "service_warranty_text",
+      "category": "optional",
+      "id": "9M2bVnosoXd7xDrsjcRg",
+      "present": true,
+      "placeholder": false,
+      "stillPlaceholder": false
+    },
+    {
+      "name": "tech_dispatch_text_default",
+      "category": "optional",
+      "id": "EvhMbzvUCEjPahiomdKj",
+      "present": true,
+      "placeholder": false,
+      "stillPlaceholder": false
+    },
+    {
+      "name": "seasonal_tuneup_offer",
+      "category": "optional",
+      "id": "VLDmuoBarMmg8k3MfmiN",
+      "present": true,
+      "placeholder": false,
+      "stillPlaceholder": false
+    },
+    {
+      "name": "min_review_for_auto_thanks",
+      "category": "optional",
+      "id": "fXexZeK4tFl4OM7KrUQA",
+      "present": true,
+      "placeholder": false,
+      "stillPlaceholder": false
+    },
+    {
+      "name": "typical_lead_time",
+      "category": "optional",
+      "id": "XWsqTHFG5rtVZ1n67MkL",
+      "present": true,
+      "placeholder": false,
+      "stillPlaceholder": false
+    },
+    {
+      "name": "payment_link",
+      "category": "optional",
+      "id": "FXWBu1Vu8v3VRcLjUORR",
+      "present": true,
+      "placeholder": true,
+      "stillPlaceholder": true
+    },
+    {
+      "name": "tone_signoff_short",
+      "category": "tone",
+      "id": "4Y3YOrsbjn4GDdJ0EYDI",
+      "present": true,
+      "placeholder": false,
+      "stillPlaceholder": false
+    },
+    {
+      "name": "tone_signoff_long",
+      "category": "tone",
+      "id": "dFLc41BT1SGfQJ2GOpRA",
+      "present": true,
+      "placeholder": false,
+      "stillPlaceholder": false
+    },
+    {
+      "name": "tone_greeting_first_msg",
+      "category": "tone",
+      "id": "72vgEwK8k4KALbSM2966",
+      "present": true,
+      "placeholder": false,
+      "stillPlaceholder": false
+    },
+    {
+      "name": "tone_greeting_repeat",
+      "category": "tone",
+      "id": "x7vRiomiODS6l9xiGQSv",
+      "present": true,
+      "placeholder": false,
+      "stillPlaceholder": false
+    },
+    {
+      "name": "compliance_sms_footer",
+      "category": "compliance",
+      "id": "XGjFIRFnEc1ys5ULTQNP",
+      "present": true,
+      "placeholder": false,
+      "stillPlaceholder": false
+    },
+    {
+      "name": "compliance_first_message_check_enabled",
+      "category": "compliance",
+      "id": "YES5e4qJSSFL8d96VDqt",
+      "present": true,
+      "placeholder": false,
+      "stillPlaceholder": false
+    },
+    {
+      "name": "compliance_email_unsub_html",
+      "category": "compliance",
+      "id": "DUl31EnKTbg41dClPtwa",
+      "present": true,
+      "placeholder": false,
+      "stillPlaceholder": false
+    },
+    {
+      "name": "a2p_brand_id",
+      "category": "compliance",
+      "id": "wdDIB67oR66BTh1Zaniy",
+      "present": true,
+      "placeholder": true,
+      "stillPlaceholder": true
+    },
+    {
+      "name": "a2p_campaign_id",
+      "category": "compliance",
+      "id": "osiQGm9ikbqDCTq7GkfD",
+      "present": true,
+      "placeholder": true,
+      "stillPlaceholder": true
+    }
+  ],
+  "tags": {
+    "endpointSupported": true,
+    "seed": [
+      {
+        "name": "trade:hvac",
+        "present": true
+      },
+      {
+        "name": "trade:electric",
+        "present": true
+      },
+      {
+        "name": "trade:roofing",
+        "present": true
+      },
+      {
+        "name": "trade:septic",
+        "present": true
+      },
+      {
+        "name": "trade:asphalt",
+        "present": true
+      },
+      {
+        "name": "trade:fence",
+        "present": true
+      },
+      {
+        "name": "trade:concrete",
+        "present": true
+      },
+      {
+        "name": "trade:other",
+        "present": true
+      },
+      {
+        "name": "source:gbp",
+        "present": true
+      },
+      {
+        "name": "source:website",
+        "present": true
+      },
+      {
+        "name": "source:referral",
+        "present": true
+      },
+      {
+        "name": "source:yard-sign",
+        "present": true
+      },
+      {
+        "name": "source:repeat",
+        "present": true
+      },
+      {
+        "name": "source:facebook",
+        "present": true
+      },
+      {
+        "name": "source:phone",
+        "present": true
+      },
+      {
+        "name": "source:walk-in",
+        "present": true
+      },
+      {
+        "name": "source:other",
+        "present": true
+      },
+      {
+        "name": "status:won",
+        "present": true
+      },
+      {
+        "name": "status:lost",
+        "present": true
+      },
+      {
+        "name": "status:dead",
+        "present": true
+      },
+      {
+        "name": "status:repeat",
+        "present": true
+      },
+      {
+        "name": "status:vip",
+        "present": true
+      },
+      {
+        "name": "status:dnc-sms",
+        "present": true
+      },
+      {
+        "name": "status:dnc-email",
+        "present": true
+      },
+      {
+        "name": "status:review-left",
+        "present": true
+      },
+      {
+        "name": "status:review-not-left",
+        "present": true
+      },
+      {
+        "name": "status:warranty-active",
+        "present": true
+      },
+      {
+        "name": "priority:hot",
+        "present": true
+      },
+      {
+        "name": "priority:warm",
+        "present": true
+      },
+      {
+        "name": "priority:cold",
+        "present": true
+      },
+      {
+        "name": "priority:nurture",
+        "present": true
+      },
+      {
+        "name": "seasonal:spring-tuneup",
+        "present": true
+      },
+      {
+        "name": "seasonal:fall-tuneup",
+        "present": true
+      },
+      {
+        "name": "seasonal:storm-followup",
+        "present": true
+      },
+      {
+        "name": "seasonal:winter-prep",
+        "present": true
+      }
+    ]
+  },
+  "counts": {
+    "fields": {
+      "spec": 20,
+      "present": 19
+    },
+    "values": {
+      "spec": 33,
+      "present": 33
+    },
+    "tagsSeed": {
+      "spec": 35,
+      "present": 35
+    }
+  }
+}

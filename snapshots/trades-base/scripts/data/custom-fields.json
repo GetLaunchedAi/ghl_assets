@@ -1,0 +1,194 @@
+{
+  "_doc": "Source of truth: snapshots/trades-base/docs/custom-fields.md. Includes ~15 core fields. The existing 'Services Requested' field on Smith Services Inc is intentionally NOT listed here — leave it alone.",
+  "fields": [
+    {
+      "name": "Trade Type",
+      "model": "contact",
+      "dataType": "SINGLE_OPTIONS",
+      "fieldKey": "contact.trade_type",
+      "placeholder": "Select primary trade",
+      "options": ["HVAC", "Electric", "Roofing", "Septic", "Asphalt", "Fence", "Concrete", "Other"],
+      "core": true,
+      "notes": "Routing logic, REACT-002 seasonal. Default = client primary trade."
+    },
+    {
+      "name": "Service Address",
+      "model": "contact",
+      "dataType": "TEXT",
+      "fieldKey": "contact.service_address",
+      "placeholder": "1234 Main St, Kalamazoo MI 49001",
+      "core": true,
+      "notes": "Used by Quote PDF and dispatcher reference."
+    },
+    {
+      "name": "Lead Source",
+      "model": "contact",
+      "dataType": "SINGLE_OPTIONS",
+      "fieldKey": "contact.lead_source",
+      "placeholder": "Where did they find us?",
+      "options": ["GBP", "Website", "Referral", "Yard Sign", "Repeat", "Other"],
+      "core": true,
+      "notes": "Reporting + REACT-001 personalization."
+    },
+    {
+      "name": "Last Contact Date",
+      "model": "contact",
+      "dataType": "DATE",
+      "fieldKey": "contact.last_contact_date",
+      "placeholder": "",
+      "core": true,
+      "notes": "Auto-updated when any outbound message is logged."
+    },
+    {
+      "name": "Preferred Contact Method",
+      "model": "contact",
+      "dataType": "SINGLE_OPTIONS",
+      "fieldKey": "contact.preferred_contact_method",
+      "placeholder": "How they want to be contacted",
+      "options": ["SMS", "Call", "Email"],
+      "core": true,
+      "notes": "Workflow branching (skip SMS if Email)."
+    },
+
+    {
+      "name": "Job Type",
+      "model": "opportunity",
+      "dataType": "TEXT",
+      "fieldKey": "opportunity.job_type",
+      "placeholder": "e.g. Furnace replacement",
+      "core": true,
+      "notes": "Quote PDF, COMP-001 reference."
+    },
+    {
+      "name": "Quote Amount",
+      "model": "opportunity",
+      "dataType": "MONETARY",
+      "fieldKey": "opportunity.quote_amount",
+      "placeholder": "0.00",
+      "core": true,
+      "notes": "Required when entering Quoted stage. Drives QF drip personalization."
+    },
+    {
+      "name": "Quote Sent Date",
+      "model": "opportunity",
+      "dataType": "DATE",
+      "fieldKey": "opportunity.quote_sent_date",
+      "placeholder": "",
+      "core": true,
+      "notes": "Auto-set on entry to Quoted stage. Drives QF-001/002/003 timing."
+    },
+    {
+      "name": "Scheduled Date",
+      "model": "opportunity",
+      "dataType": "DATE",
+      "fieldKey": "opportunity.scheduled_date",
+      "placeholder": "",
+      "core": true,
+      "notes": "Required when entering Scheduled stage. Drives APT-001/002/003 timing."
+    },
+    {
+      "name": "Scheduled Time Window",
+      "model": "opportunity",
+      "dataType": "TEXT",
+      "fieldKey": "opportunity.scheduled_time_window",
+      "placeholder": "e.g. 1:00-3:00 PM",
+      "core": true,
+      "notes": "APT-001/002/003 body."
+    },
+    {
+      "name": "Completion Date",
+      "model": "opportunity",
+      "dataType": "DATE",
+      "fieldKey": "opportunity.completion_date",
+      "placeholder": "",
+      "core": true,
+      "notes": "Required when entering Completed. Drives REV-001/002 + REACT-001 day-90 calc."
+    },
+    {
+      "name": "Job Cost (Final)",
+      "model": "opportunity",
+      "dataType": "MONETARY",
+      "fieldKey": "opportunity.job_cost_final",
+      "placeholder": "0.00",
+      "core": true,
+      "notes": "Reporting + invoicing. May differ from quote."
+    },
+    {
+      "name": "Review Sent",
+      "model": "opportunity",
+      "dataType": "CHECKBOX",
+      "fieldKey": "opportunity.review_sent",
+      "placeholder": "",
+      "options": ["Yes"],
+      "core": true,
+      "notes": "Auto-set true when REV-001 sends. Prevents double-sends."
+    },
+    {
+      "name": "Review Left",
+      "model": "opportunity",
+      "dataType": "CHECKBOX",
+      "fieldKey": "opportunity.review_left",
+      "placeholder": "",
+      "options": ["Yes"],
+      "core": true,
+      "notes": "Auto-detected via Google webhook or manual mark. If true, skip REV-002."
+    },
+    {
+      "name": "Review Star Rating",
+      "model": "opportunity",
+      "dataType": "NUMERICAL",
+      "fieldKey": "opportunity.review_star_rating",
+      "placeholder": "1-5",
+      "core": true,
+      "notes": "Routes 5-star vs <5-star auto-thanks branching."
+    },
+    {
+      "name": "Lost Reason",
+      "model": "opportunity",
+      "dataType": "SINGLE_OPTIONS",
+      "fieldKey": "opportunity.lost_reason",
+      "placeholder": "Why did we lose it?",
+      "options": ["Price", "Timing", "Went with competitor", "Not qualified", "No response", "Other"],
+      "core": true,
+      "system": true,
+      "notes": "GHL system field on opportunity status=lost. Auto-populated on close. Skipped by create + verify scripts (system: true)."
+    },
+    {
+      "name": "Won Reason",
+      "model": "opportunity",
+      "dataType": "SINGLE_OPTIONS",
+      "fieldKey": "opportunity.won_reason",
+      "placeholder": "Why did they pick us?",
+      "options": ["Price", "Speed", "Referral trust", "Brand", "Repeat customer", "Other"],
+      "core": true,
+      "notes": "Reporting."
+    },
+    {
+      "name": "Tech Assigned",
+      "model": "opportunity",
+      "dataType": "TEXT",
+      "fieldKey": "opportunity.tech_assigned",
+      "placeholder": "Tech first name",
+      "core": true,
+      "notes": "Internal + APT-004. Per-client tech roster — kept TEXT here so the snapshot stays portable; convert to SINGLE_OPTIONS after the per-client tech list is known."
+    },
+    {
+      "name": "Tech Vehicle",
+      "model": "opportunity",
+      "dataType": "TEXT",
+      "fieldKey": "opportunity.tech_vehicle",
+      "placeholder": "e.g. white Ford F-250",
+      "core": false,
+      "notes": "Optional. Used by APT-004 Variant A. If not set, workflow falls through to Variant B."
+    },
+    {
+      "name": "Job Notes",
+      "model": "opportunity",
+      "dataType": "LARGE_TEXT",
+      "fieldKey": "opportunity.job_notes",
+      "placeholder": "Free-form internal notes",
+      "core": true,
+      "notes": "Internal."
+    }
+  ]
+}

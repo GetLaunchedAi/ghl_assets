@@ -1,0 +1,200 @@
+{
+  "business_name": {
+    "id": "rQhoyhCWKhZKdb2oYwQM",
+    "created": true,
+    "category": "required",
+    "placeholder": false
+  },
+  "business_phone": {
+    "id": "Rmxgj5pF6lJy53sjYahn",
+    "created": true,
+    "category": "required",
+    "placeholder": true
+  },
+  "business_email": {
+    "id": "RKHlFMHUjOXA20eP0485",
+    "created": true,
+    "category": "required",
+    "placeholder": true
+  },
+  "business_address": {
+    "id": "U8Fkvk5kEilIIfyFp7em",
+    "created": true,
+    "category": "required",
+    "placeholder": true
+  },
+  "service_area": {
+    "id": "zC5Y9Q78Y9RDsPn3H4sk",
+    "created": true,
+    "category": "required",
+    "placeholder": true
+  },
+  "review_link": {
+    "id": "LrA2pJX9E5SKJ1RgqgsX",
+    "created": true,
+    "category": "required",
+    "placeholder": true
+  },
+  "booking_link": {
+    "id": "q4SQ5jvUit7XnRCTypm9",
+    "created": true,
+    "category": "required",
+    "placeholder": true
+  },
+  "office_hours": {
+    "id": "HwtE8BnowgD2kFVk2J3x",
+    "created": true,
+    "category": "required",
+    "placeholder": true
+  },
+  "after_hours_message": {
+    "id": "dUEAGInoXlYkCTGNY3lK",
+    "created": true,
+    "category": "required",
+    "placeholder": false
+  },
+  "owner_name": {
+    "id": "ihX5DowD8vG3PXhIfXTv",
+    "created": true,
+    "category": "required",
+    "placeholder": true
+  },
+  "emergency_phone": {
+    "id": "f7GZbuqQ8N2yfttz6R4m",
+    "created": true,
+    "category": "optional",
+    "placeholder": true
+  },
+  "dispatch_email": {
+    "id": "xMWYXdi55bYdZ11D8gbh",
+    "created": true,
+    "category": "optional",
+    "placeholder": true
+  },
+  "owner_phone": {
+    "id": "raIefPh7GCXX3XxxxClw",
+    "created": true,
+    "category": "optional",
+    "placeholder": true
+  },
+  "social_facebook": {
+    "id": "SzMMfr3Ntk78rKvF6xfJ",
+    "created": true,
+    "category": "optional",
+    "placeholder": true
+  },
+  "social_instagram": {
+    "id": "pmWOYaZ3d46sgBHJAoH1",
+    "created": true,
+    "category": "optional",
+    "placeholder": true
+  },
+  "website_url": {
+    "id": "ZylfGZ1tazLBMRGXeJwJ",
+    "created": true,
+    "category": "optional",
+    "placeholder": true
+  },
+  "financing_link": {
+    "id": "VZd0PCllNllZmX9kGcTN",
+    "created": true,
+    "category": "optional",
+    "placeholder": true
+  },
+  "financing_threshold": {
+    "id": "0lu31DEza2CTw524lzII",
+    "created": true,
+    "category": "optional",
+    "placeholder": false
+  },
+  "service_warranty_text": {
+    "id": "9M2bVnosoXd7xDrsjcRg",
+    "created": true,
+    "category": "optional",
+    "placeholder": false
+  },
+  "tech_dispatch_text_default": {
+    "id": "EvhMbzvUCEjPahiomdKj",
+    "created": true,
+    "category": "optional",
+    "placeholder": false
+  },
+  "seasonal_tuneup_offer": {
+    "id": "VLDmuoBarMmg8k3MfmiN",
+    "created": true,
+    "category": "optional",
+    "placeholder": false
+  },
+  "min_review_for_auto_thanks": {
+    "id": "fXexZeK4tFl4OM7KrUQA",
+    "created": true,
+    "category": "optional",
+    "placeholder": false
+  },
+  "typical_lead_time": {
+    "id": "XWsqTHFG5rtVZ1n67MkL",
+    "created": true,
+    "category": "optional",
+    "placeholder": false
+  },
+  "payment_link": {
+    "id": "FXWBu1Vu8v3VRcLjUORR",
+    "created": true,
+    "category": "optional",
+    "placeholder": true
+  },
+  "tone_signoff_short": {
+    "id": "4Y3YOrsbjn4GDdJ0EYDI",
+    "created": true,
+    "category": "tone",
+    "placeholder": false
+  },
+  "tone_signoff_long": {
+    "id": "dFLc41BT1SGfQJ2GOpRA",
+    "created": true,
+    "category": "tone",
+    "placeholder": false
+  },
+  "tone_greeting_first_msg": {
+    "id": "72vgEwK8k4KALbSM2966",
+    "created": true,
+    "category": "tone",
+    "placeholder": false
+  },
+  "tone_greeting_repeat": {
+    "id": "x7vRiomiODS6l9xiGQSv",
+    "created": true,
+    "category": "tone",
+    "placeholder": false
+  },
+  "compliance_sms_footer": {
+    "id": "XGjFIRFnEc1ys5ULTQNP",
+    "created": true,
+    "category": "compliance",
+    "placeholder": false
+  },
+  "compliance_first_message_check_enabled": {
+    "id": "YES5e4qJSSFL8d96VDqt",
+    "created": true,
+    "category": "compliance",
+    "placeholder": false
+  },
+  "compliance_email_unsub_html": {
+    "id": "DUl31EnKTbg41dClPtwa",
+    "created": true,
+    "category": "compliance",
+    "placeholder": false
+  },
+  "a2p_brand_id": {
+    "id": "wdDIB67oR66BTh1Zaniy",
+    "created": true,
+    "category": "compliance",
+    "placeholder": true
+  },
+  "a2p_campaign_id": {
+    "id": "osiQGm9ikbqDCTq7GkfD",
+    "created": true,
+    "category": "compliance",
+    "placeholder": true
+  }
+}

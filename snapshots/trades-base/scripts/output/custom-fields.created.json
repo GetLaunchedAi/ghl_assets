@@ -1,0 +1,108 @@
+{
+  "Trade Type": {
+    "id": "4TpCCk3qg6Mrwi2rM2Xy",
+    "created": true,
+    "model": "contact",
+    "dataType": "SINGLE_OPTIONS"
+  },
+  "Service Address": {
+    "id": "s2qDkdR9YDzs6TamD3cY",
+    "created": false,
+    "model": "contact"
+  },
+  "Lead Source": {
+    "id": "URSIuPp6TNy7xZiiR3tB",
+    "created": true,
+    "model": "contact",
+    "dataType": "SINGLE_OPTIONS"
+  },
+  "Last Contact Date": {
+    "id": "IjxU2u9pH1YkATtyxi2l",
+    "created": false,
+    "model": "contact"
+  },
+  "Preferred Contact Method": {
+    "id": "lrGGkKLfVsgBdISJvqUM",
+    "created": true,
+    "model": "contact",
+    "dataType": "SINGLE_OPTIONS"
+  },
+  "Job Type": {
+    "id": "FVLoCzMXuWcKGyWrxUJF",
+    "created": false,
+    "model": "opportunity"
+  },
+  "Quote Amount": {
+    "id": "J4HwK9mDCyMcqycgZlhH",
+    "created": false,
+    "model": "opportunity"
+  },
+  "Quote Sent Date": {
+    "id": "CkjHKV4csZk6KiLMfOMc",
+    "created": false,
+    "model": "opportunity"
+  },
+  "Scheduled Date": {
+    "id": "Vwxeb0URgHKPgw32tW8G",
+    "created": false,
+    "model": "opportunity"
+  },
+  "Scheduled Time Window": {
+    "id": "eXwaj1oP3jvisx1BSgya",
+    "created": false,
+    "model": "opportunity"
+  },
+  "Completion Date": {
+    "id": "HlBNjnti0JeY2ZnTL50C",
+    "created": false,
+    "model": "opportunity"
+  },
+  "Job Cost (Final)": {
+    "id": "lp8ohrYobHx48mAW3DYn",
+    "created": false,
+    "model": "opportunity"
+  },
+  "Review Sent": {
+    "id": "UtwBUbr1HADW3DrhIwgK",
+    "created": true,
+    "model": "opportunity",
+    "dataType": "CHECKBOX"
+  },
+  "Review Left": {
+    "id": "0f8n1oGGFU6qQ58RFPIq",
+    "created": true,
+    "model": "opportunity",
+    "dataType": "CHECKBOX"
+  },
+  "Review Star Rating": {
+    "id": "5cKlOBFVSdIUlDuaL1rX",
+    "created": false,
+    "model": "opportunity"
+  },
+  "Lost Reason": {
+    "id": "Cn8VsBD7Bl3rAl7JAlAY",
+    "created": false,
+    "model": "opportunity"
+  },
+  "Won Reason": {
+    "id": "oShTrXtpSgj3QILDumaH",
+    "created": true,
+    "model": "opportunity",
+    "dataType": "SINGLE_OPTIONS"
+  },
+  "Tech Assigned": {
+    "id": "BeMRyeXLOV2hxvjTBLQX",
+    "created": false,
+    "model": "opportunity"
+  },
+  "Tech Vehicle": {
+    "id": "0BK9cMCx8ldwFBOewP4t",
+    "created": false,
+    "model": "opportunity"
+  },
+  "Job Notes": {
+    "id": "al6grllumtBlPzrK0F0H",
+    "created": false,
+    "model": "opportunity"
+  }
+}
