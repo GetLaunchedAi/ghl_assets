@@ -514,10 +514,10 @@ Settings -> Automation -> Workflows -> "+ Create Workflow" -> name `WF-006 Revie
 
 6. Click "+" -> `Send SMS`. Body:
    ```
-   {{contact.first_name}}, just saw your review. Means a lot — thank you.
-   – {{custom_values.owner_name}}
+   {{contact.first_name}}, just saw your review. Means a lot - thank you.
+   - {{custom_values.owner_name}}
    ```
-   Save.
+   (Plain ASCII hyphens — both the inline em-dash and the signature en-dash were swapped to keep the SMS GSM-7 single-segment.) Save.
 7. Click "+" -> `Create Task`. Assigned to: `Owner` (location's primary user). Title: `Post public reply to {{contact.first_name}}'s review`. Description (this is the suggested public reply body for staff to copy-paste into Google Business Profile):
    ```
    Suggested reply body:

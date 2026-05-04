@@ -100,6 +100,29 @@ Optional, applied automatically by `90-Day Reactivation` for HVAC and roofing pr
 | `seasonal:storm-followup` | Roofing — recently had a regional storm event |
 | `seasonal:winter-prep` | Septic, asphalt — pre-winter outreach window |
 
+### Workflow runtime tags (seeded so workflows can add/remove without first-run errors)
+
+| Tag | Set by | Cleared by | Purpose |
+|-----|--------|-----------|---------|
+| `mct:cooldown` | WF-1 (Missed-Call Text-Back) on send | WF-9 (Tag Hygiene) after 5 min | Prevents duplicate text-back if customer calls twice |
+| `compliance:initial-sms-sent` | First outbound SMS in any workflow | Never (sticky) | Marks that the compliance footer has been sent at least once |
+| `quote:revised` | Manual or quote-update workflow | Manual | Flags a quote was changed after first send — alters QF drip phrasing |
+| `escalation:open` | WF-3 / WF-4 / WF-6 on owner alert | Manual when owner closes loop | Owner sees in daily report; signals an open issue |
+| `tech:dispatched` | WF-4 on "tech is on the way" SMS | WF-9 once Completion Date passes | Prevents APT-004 double-send |
+| `apt:reminder-sent` | WF-4 after APT-002 (24h) | WF-9 once Completion Date passes | Prevents reminder double-send across reschedules |
+| `apt:confirmed` | WF-4 when customer replies confirming | WF-9 once Completion Date passes | Skips final 2h reminder |
+| `apt:reschedule-requested` | WF-4 when customer replies requesting reschedule | WF-9 once Completion Date passes | Routes to dispatcher |
+| `review:low` | WF-6 Path B (<5★) | Manual | Flags low review for owner queue |
+
+### Yearly reactivation guards
+
+| Tag | Purpose |
+|-----|---------|
+| `react:fall-sent-YYYY` | WF-7 sets after sending the fall reactivation in year YYYY. Prevents a second fall send same year. |
+| `react:spring-sent-YYYY` | Same, for spring. |
+
+Re-run `npm run create:tags` every January to seed the next year's pair (or pre-seed several years out — they're cheap).
+
 ## Examples
 
 A complete contact profile might carry:

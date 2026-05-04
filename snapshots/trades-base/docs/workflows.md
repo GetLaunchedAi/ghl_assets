@@ -211,9 +211,10 @@ The 9 workflows that ship with Trades-Base — 7 customer-facing flows plus 2 he
 
 3a. **Send SMS** (template inline, no separate ID — too short to library):
    ```
-   {{contact.first_name}}, just saw your review. Means a lot — thank you.
-   – {{owner_name}}
+   {{contact.first_name}}, just saw your review. Means a lot - thank you.
+   - {{owner_name}}
    ```
+   (Plain ASCII hyphens — keeps the message GSM-7 single-segment.)
 4a. **Generate a draft public reply** for staff to post on Google (GHL doesn't auto-post; this is a draft in the staff dashboard). Default body:
    ```
    Thanks {{contact.first_name}}! Glad we could help with the {{opportunity.job_type}}. Appreciate you taking the time to leave a review.

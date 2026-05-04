@@ -2,178 +2,208 @@
   "tags": [
     {
       "name": "trade:hvac",
-      "created": true,
-      "id": "VFIOLLfkbjaJu5dZ14sW"
+      "created": false
     },
     {
       "name": "trade:electric",
-      "created": true,
-      "id": "HnVJCakSwVuEG7lDmbd1"
+      "created": false
     },
     {
       "name": "trade:roofing",
-      "created": true,
-      "id": "kuKY8HhcTUKMGEaYedze"
+      "created": false
     },
     {
       "name": "trade:septic",
-      "created": true,
-      "id": "cq8uGSmVnQESfE5qY3Ac"
+      "created": false
     },
     {
       "name": "trade:asphalt",
-      "created": true,
-      "id": "l3kDflMD7R3VRDnEneaj"
+      "created": false
     },
     {
       "name": "trade:fence",
-      "created": true,
-      "id": "k1BLfI3gyO33nOYZFkOX"
+      "created": false
     },
     {
       "name": "trade:concrete",
-      "created": true,
-      "id": "AReuf9IO6vrrQnoVIFuL"
+      "created": false
     },
     {
       "name": "trade:other",
-      "created": true,
-      "id": "curaOXlPiZYCtz8XkC0W"
+      "created": false
     },
     {
       "name": "source:gbp",
-      "created": true,
-      "id": "25UgWMmc4GU92Pc3JofM"
+      "created": false
     },
     {
       "name": "source:website",
-      "created": true,
-      "id": "NzkZEegeN2B5j95CKhcK"
+      "created": false
     },
     {
       "name": "source:referral",
-      "created": true,
-      "id": "93TAZT3rNTzTUueR8pjx"
+      "created": false
     },
     {
       "name": "source:yard-sign",
-      "created": true,
-      "id": "XmSu6BZVOGQW8khnKzSs"
+      "created": false
     },
     {
       "name": "source:repeat",
-      "created": true,
-      "id": "dgiw8zTF28Ax2ogvdVvi"
+      "created": false
     },
     {
       "name": "source:facebook",
-      "created": true,
-      "id": "WAME5TijyLhKUnbQIap1"
+      "created": false
     },
     {
       "name": "source:phone",
-      "created": true,
-      "id": "2nEGKTeZ5dAbzzG1BOOW"
+      "created": false
     },
     {
       "name": "source:walk-in",
-      "created": true,
-      "id": "WJZKB1CNJqwLhNrujDdu"
+      "created": false
     },
     {
       "name": "source:other",
-      "created": true,
-      "id": "SIAfaC2dhgkHogwU2txB"
+      "created": false
     },
     {
       "name": "status:won",
-      "created": true,
-      "id": "NojDJoaJACPbKOskfpEX"
+      "created": false
     },
     {
       "name": "status:lost",
-      "created": true,
-      "id": "B9R0Q4HBVikKkmK5ihUv"
+      "created": false
     },
     {
       "name": "status:dead",
-      "created": true,
-      "id": "vIGbjCm0n6wcQJs7POK4"
+      "created": false
     },
     {
       "name": "status:repeat",
-      "created": true,
-      "id": "UeVlhcCM3symh1gODIT6"
+      "created": false
     },
     {
       "name": "status:vip",
-      "created": true,
-      "id": "ohrYht4eS8yUCOjEeRJy"
+      "created": false
     },
     {
       "name": "status:dnc-sms",
-      "created": true,
-      "id": "6xeV663340AR5E6IHqGR"
+      "created": false
     },
     {
       "name": "status:dnc-email",
-      "created": true,
-      "id": "jj2kiZeHwztJhPLTrOhS"
+      "created": false
     },
     {
       "name": "status:review-left",
-      "created": true,
-      "id": "57nmf9fPQnF1pD1jMFUn"
+      "created": false
     },
     {
       "name": "status:review-not-left",
-      "created": true,
-      "id": "bkXewiMnOrIIhNDi9eRk"
+      "created": false
     },
     {
       "name": "status:warranty-active",
-      "created": true,
-      "id": "Rwkk7llyKjaA8yCGBoNT"
+      "created": false
     },
     {
       "name": "priority:hot",
-      "created": true,
-      "id": "WJUf7RKy483l2xmW32S6"
+      "created": false
     },
     {
       "name": "priority:warm",
-      "created": true,
-      "id": "4CGsCS1BNxDArgGJWQvB"
+      "created": false
     },
     {
       "name": "priority:cold",
-      "created": true,
-      "id": "Py7LRkIXEjo94jNgJ7ao"
+      "created": false
     },
     {
       "name": "priority:nurture",
-      "created": true,
-      "id": "b4CevaycoqWBp3lGPPfI"
+      "created": false
     },
     {
       "name": "seasonal:spring-tuneup",
-      "created": true,
-      "id": "JjcIFDdzC5hxxgqqCaao"
+      "created": false
     },
     {
       "name": "seasonal:fall-tuneup",
-      "created": true,
-      "id": "3yoPLdrPQYwBbtm1yJt3"
+      "created": false
     },
     {
       "name": "seasonal:storm-followup",
-      "created": true,
-      "id": "jfIa36BbMAy4CkSY44x7"
+      "created": false
     },
     {
       "name": "seasonal:winter-prep",
+      "created": false
+    },
+    {
+      "name": "mct:cooldown",
       "created": true,
-      "id": "JdJ2hHuF0rvhJ0rVZzBA"
+      "id": "lZXNll1GnREsM7OmvQXU"
+    },
+    {
+      "name": "compliance:initial-sms-sent",
+      "created": true,
+      "id": "DqlUZ3PoPHuMCjBZZ53y"
+    },
+    {
+      "name": "quote:revised",
+      "created": true,
+      "id": "t93tO3HJeQ4HHydwSHT7"
+    },
+    {
+      "name": "escalation:open",
+      "created": true,
+      "id": "8MrgWHHuefO9Wfojk8zj"
+    },
+    {
+      "name": "tech:dispatched",
+      "created": true,
+      "id": "cxpZnIOu9BDvE2cJM4u9"
+    },
+    {
+      "name": "apt:reminder-sent",
+      "created": true,
+      "id": "IPIqnoczP7loNAsggTIg"
+    },
+    {
+      "name": "apt:confirmed",
+      "created": true,
+      "id": "vfSMu95w2pwb4B7X2WYP"
+    },
+    {
+      "name": "apt:reschedule-requested",
+      "created": true,
+      "id": "sjhTTP6jDIiBoEExWpyn"
+    },
+    {
+      "name": "review:low",
+      "created": true,
+      "id": "G1inpFMCiuFeQAHA1Jop"
+    },
+    {
+      "name": "react:fall-sent-2026",
+      "created": true,
+      "id": "0CAIYOVnN0CIbMbC5dqc"
+    },
+    {
+      "name": "react:spring-sent-2026",
+      "created": true,
+      "id": "J8kzgIXII2OQJTcdcTML"
+    },
+    {
+      "name": "react:fall-sent-2027",
+      "created": true,
+      "id": "68E99lV2IICalkXJnvtX"
+    },
+    {
+      "name": "react:spring-sent-2027",
+      "created": true,
+      "id": "fsiRy7GUs5yhmvgnp5wA"
     }
   ]
 }

@@ -53,11 +53,11 @@
     {
       "name": "Job Type",
       "model": "opportunity",
-      "dataType": "TEXT",
+      "dataType": "LARGE_TEXT",
       "fieldKey": "opportunity.job_type",
       "placeholder": "e.g. Furnace replacement",
       "core": true,
-      "notes": "Quote PDF, COMP-001 reference."
+      "notes": "Quote PDF, COMP-001 reference. LARGE_TEXT so booking-form descriptions and multi-line job specs fit."
     },
     {
       "name": "Quote Amount",
@@ -141,17 +141,6 @@
       "placeholder": "1-5",
       "core": true,
       "notes": "Routes 5-star vs <5-star auto-thanks branching."
-    },
-    {
-      "name": "Lost Reason",
-      "model": "opportunity",
-      "dataType": "SINGLE_OPTIONS",
-      "fieldKey": "opportunity.lost_reason",
-      "placeholder": "Why did we lose it?",
-      "options": ["Price", "Timing", "Went with competitor", "Not qualified", "No response", "Other"],
-      "core": true,
-      "system": true,
-      "notes": "GHL system field on opportunity status=lost. Auto-populated on close. Skipped by create + verify scripts (system: true)."
     },
     {
       "name": "Won Reason",

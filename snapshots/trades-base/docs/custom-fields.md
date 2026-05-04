@@ -25,7 +25,7 @@ We deliberately do not ship custom fields for DNC or Existing Customer. The beha
 
 | Field | Type | Example | Used by | Notes |
 |-------|------|---------|---------|-------|
-| Job Type | Text | `Furnace replacement` | Quote PDF, internal reference, COMP-001 | Free text, e.g., "Asphalt driveway repair", "20A circuit install" |
+| Job Type | Long Text | `Furnace replacement` | Quote PDF, internal reference, COMP-001, calendar/form descriptions | Long-text so multi-line booking-form intake fits. E.g., "Asphalt driveway repair", "20A circuit install — also need outdoor outlet" |
 | Quote Amount | Currency | `4850.00` | Quote PDF, reporting, QF-001 personalization | Required when entering Quoted stage |
 | Quote Sent Date | Date | `2026-04-25` | Drives QF-001/002/003 timing | Auto-set on entry to Quoted stage |
 | Scheduled Date | Date | `2026-05-08` | APT-001/002/003 timing, dispatcher view | Required when entering Scheduled stage |
@@ -35,8 +35,9 @@ We deliberately do not ship custom fields for DNC or Existing Customer. The beha
 | Review Sent | Boolean | `true` | Prevents double-sends; REV-002 logic | Auto-set true when REV-001 sends |
 | Review Left | Boolean | `false` | Auto-detected via Google webhook or manual mark | If true, skip REV-002 |
 | Review Star Rating | Number | `5` | Routes 5-star vs <5-star auto-thanks | 1–5 |
-| Lost Reason | Dropdown | `Price` | Reporting | Options: Price, Timing, Went with competitor, Not qualified, No response, Other |
 | Won Reason | Dropdown | `Referral trust` | Reporting | Options: Price, Speed, Referral trust, Brand, Repeat customer, Other |
+
+> **Lost Reason** is intentionally NOT a custom field. GHL has a native `Lost Reason` on every opportunity when status flips to lost — the snapshot uses that. Per-client option list (e.g., Price, Timing, Went with competitor, Not qualified, No response, Other) is set at deploy time under **Settings → Pipelines → Lost Reasons**.
 | Tech Assigned | Dropdown | `Mike` | Internal, APT-004 | Options populated per client (their tech roster) |
 | Tech Vehicle | Text | `white Ford F-250` | APT-004 Variant A | Optional. Used in APT-004 Variant A only; if not set, the workflow skips to Variant B. |
 | Job Notes | Text (long) | `Customer wants tech to call before arrival` | Internal | Free text |
@@ -46,14 +47,14 @@ We deliberately do not ship custom fields for DNC or Existing Customer. The beha
 - **Quote Amount** drives the QF drip personalization and lets us segment "high-value lost leads" for owner attention.
 - **Completion Date** vs **Scheduled Date** are kept separate so reschedules don't break review-request timing.
 - **Review Star Rating** is the gate for the auto-thanks branching workflow. Without it, you can't send "thanks for the 5 stars" without risking sending it to a 2-star reviewer.
-- **Lost Reason / Won Reason** are kept even though GHL has a built-in reason field, because the dropdown options here are tuned for trade businesses and feed our reporting.
+- **Won Reason** is custom (not GHL native) so the dropdown options are tuned for trade businesses and feed our reporting. Lost Reason uses GHL's native field — see callout above.
 
 ## Field validation rules (suggested)
 
 - `Quote Amount`: required when stage = Quoted, otherwise warn
 - `Scheduled Date`: required when stage = Scheduled, otherwise block
 - `Completion Date`: required when stage = Completed, otherwise block
-- `Lost Reason`: required when status = lost
+- Native `Lost Reason` (GHL pipeline setting): required when status = lost — configure under Settings → Pipelines per-client
 - `Trade Type`: pre-filled to client's primary trade on contact create
 
 ## Optional / per-client extensions

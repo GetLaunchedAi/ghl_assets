@@ -1,5 +1,5 @@
 {
-  "_doc": "Source of truth: snapshots/trades-base/docs/tags.md. Static seed list only. stage:* is added on demand by the Stage Mirror workflow. mct:cooldown and apt:confirmed are transient runtime tags and are NOT seeded here.",
+  "_doc": "Source of truth: snapshots/trades-base/docs/tags.md. Seeds the static taxonomy + transient/runtime tags that workflows reference (seeding avoids first-run errors when a workflow tries to add/remove a tag GHL has never seen). stage:* is still added on demand by the Stage Mirror workflow. react:*-sent-YYYY tags are seeded for the current and next year — re-run this script each January to add the next year.",
   "tags": [
     "trade:hvac",
     "trade:electric",
@@ -39,6 +39,21 @@
     "seasonal:spring-tuneup",
     "seasonal:fall-tuneup",
     "seasonal:storm-followup",
-    "seasonal:winter-prep"
+    "seasonal:winter-prep",
+
+    "mct:cooldown",
+    "compliance:initial-sms-sent",
+    "quote:revised",
+    "escalation:open",
+    "tech:dispatched",
+    "apt:reminder-sent",
+    "apt:confirmed",
+    "apt:reschedule-requested",
+    "review:low",
+
+    "react:fall-sent-2026",
+    "react:spring-sent-2026",
+    "react:fall-sent-2027",
+    "react:spring-sent-2027"
   ]
 }
